@@ -1,4 +1,4 @@
-# 
+# VIP Project Origin scripts. Com aprendizado por reforço e tomada de decisão automatizada — otimizado para máximo desempenho.
 
 
 
